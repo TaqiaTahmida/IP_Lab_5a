@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>BMI Result</title>
+</head>
+<body>
+    <div th:insert="~{fragments.html :: header}"></div>
+  <h2 th:text="#{health.welcome(${name})}">Welcome</h2>
+  <p>Name: <span th:text="${name}">User</span></p>
+  <p>Age: <span th:text="${age}">0</span></p>
+  <p>Your BMI: <span th:text="${bmiValue}">0.0</span></p>
+  <p>Category: <span th:text="${bmiCategory}">Normal</span></p>
+  <p th:text="#{bmi.advice(${bmiValue}, ${bmiCategory})}">BMI Advice</p>
+
+  <nav>
+    <a th:href="@{/bmi/form}">BMI Form</a> |
+    <a th:href="@{/bmi/result}">BMI Result</a> |
+    <a th:href="@{/profile}">My Health Profile</a>
+  </nav>
+</body>
+</html>

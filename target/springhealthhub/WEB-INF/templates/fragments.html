@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<div th:fragment="header">
+  <h1>HealthHub@UTM</h1>
+  <p>Simple Health Monitoring Portal (Using Thymeleaf)</p>
+  <nav>
+    <a th:href="@{/bmi/form}">BMI Form</a> |
+    <a th:href="@{/bmi/result}">BMI Result</a> |
+    <a th:href="@{/profile}">Profile</a> |
+    <a th:href="@{/dashboard}">Dashboard</a>
+  </nav>
+</div>
+</body>
+</html>

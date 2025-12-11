@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>HealthHub@UTM - BMI</title>
+</head>
+<body>
+      <div th:insert="~{fragments.html :: header}"></div>
+  <h2 th:text="'Hello, ' + ${person.name} + '!'">Hello, User!</h2>
+  <p>Your BMI is: <span th:text="${person.bmi}">0.0</span></p>
+  <p>Category: <span th:text="${person.category}">Normal</span></p>
+
+  <p><a th:href="@{/api/person}">Test REST API</a></p>
+</body>
+</html>
